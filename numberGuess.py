@@ -1,9 +1,9 @@
-# Lets try to make number guess as a quikc project
+# Lets try to make number guess as a quick project
 
 import random
-number = int(random.randint(1,5))
-guess = 0
-tries = 0
+difficulty = int(input("Enter difficulty, greater means harder: "))
+number = int(random.randint(1, difficulty))
+guess = 0; tries = 0
 while not (number == guess):
     guess = int(input("Take a guess: "))
     tries += 1
